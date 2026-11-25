@@ -38,7 +38,7 @@ data dir). Losing the master key means the secrets cannot be decrypted.
 
 ### Build from source
 ```powershell
-cd C:\Users\vuanh\Downloads\porpoises\Porpoise_ide
+cd D:\porpoises\Porpoise_ide
 
 # Stop any running Porpoise processes first — a running exe locks the file
 # and makes the build fail with "Access denied / file in use":

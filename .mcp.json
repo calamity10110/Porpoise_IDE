@@ -4,7 +4,7 @@
       "command": "repowise",
       "args": [
         "mcp",
-        "C:/Users/vuanh/Downloads/porpoises/Porpoise_ide",
+        "D:/porpoises/Porpoise_ide",
         "--transport",
         "stdio"
       ],
