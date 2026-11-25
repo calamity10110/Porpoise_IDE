@@ -9,3 +9,6 @@ description = "AG-UI 1.0 protocol events, SSE encoding, and run translation for 
 serde.workspace = true
 serde_json.workspace = true
 uuid.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["macros", "rt"] }
